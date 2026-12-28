@@ -88,3 +88,9 @@ Under a 200-byte cap, our best tested NumPy program scored **95.98%**. A separat
 [Training and 28 standalone programs](experiments/byte500/) · [Full test log](experiments/byte500/verified.txt)
 
 The 497-byte program scored **98.31%**. The shortest program in this round to reach 99% used **1,361 bytes** and scored **99.03%**. These exploratory comparisons reuse the standard MNIST test set.
+
+## The 5,000-byte challenge
+
+[Training and nine standalone CNNs](experiments/byte5000/) · [Best observed program](experiments/byte5000/s60000_7_1_86_1.py)
+
+A 4,380-byte nine-level CNN scored **99.61%** on the standard MNIST test set with five translated views. All nine programs matched their independent PyTorch checks. The 99.9% target remains open.

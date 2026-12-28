@@ -73,3 +73,9 @@ blocks.py / blocks.cpp 改编自 [ajanraj/mnist 的 MIT 训练器](https://githu
 [训练脚本和 28 个独立程序](experiments/byte500/) · [逐图验证记录](experiments/byte500/verified.txt)
 
 预算内最好的程序为 **497 字节，98.31%**。本轮达到 99% 的最短程序为 **1,361 字节，99.03%**。多轮探索使用同一份 MNIST 测试集。
+
+## 5,000 字节挑战
+
+[训练与九个独立程序](experiments/byte5000/) · [本轮最佳程序](experiments/byte5000/s60000_7_1_86_1.py)
+
+九级量化卷积网络合并五个位置的预测，在 4,380 字节下达到 **99.61%**。九个程序与独立 PyTorch 实现的预测逐张一致，仍未达到 99.9%。
