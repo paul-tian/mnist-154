@@ -1,0 +1,73 @@
+{
+  "model": "m60000_0_2__48_all.py",
+  "sha256": "d52e2ecf491b757ff5104c5a676982591249e5f041981b76d3f73c0a29dae2f5",
+  "bytes": 10148,
+  "cpu": "Apple M5 Max",
+  "macos": "27.3.1",
+  "python": "3.13.13",
+  "numpy": "2.5.5",
+  "correct": 9969,
+  "wall_s": 9.422988459,
+  "cpu_s": 9.412574,
+  "images_s": 1061.2344526909496,
+  "full_peak_bytes": 58277888,
+  "all_images": {
+    "n": 10000,
+    "mean_ms": 0.942020018,
+    "median_ms": 0.863333,
+    "p95_ms": 0.9358023999999998,
+    "p99_ms": 7.307402080000001
+  },
+  "regular": {
+    "n": 9891,
+    "mean_ms": 0.8696100201193003,
+    "median_ms": 0.863041,
+    "p95_ms": 0.9291045,
+    "p99_ms": 0.9660542000000002
+  },
+  "extra": {
+    "n": 109,
+    "mean_ms": 7.512729091743122,
+    "median_ms": 7.493042,
+    "p95_ms": 7.8295922,
+    "p99_ms": 7.92252392
+  },
+  "memory": [
+    {
+      "index": 0,
+      "extra": false,
+      "before_bytes": 35422208,
+      "peak_bytes": 47726592
+    },
+    {
+      "index": 0,
+      "extra": false,
+      "before_bytes": 35553280,
+      "peak_bytes": 47890432
+    },
+    {
+      "index": 0,
+      "extra": false,
+      "before_bytes": 35389440,
+      "peak_bytes": 47628288
+    },
+    {
+      "index": 151,
+      "extra": true,
+      "before_bytes": 35504128,
+      "peak_bytes": 48070656
+    },
+    {
+      "index": 151,
+      "extra": true,
+      "before_bytes": 35520512,
+      "peak_bytes": 48037888
+    },
+    {
+      "index": 151,
+      "extra": true,
+      "before_bytes": 35487744,
+      "peak_bytes": 48119808
+    }
+  ]
+}

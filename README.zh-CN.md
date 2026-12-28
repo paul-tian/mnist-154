@@ -79,3 +79,9 @@ blocks.py / blocks.cpp 改编自 [ajanraj/mnist 的 MIT 训练器](https://githu
 [训练与九个独立程序](experiments/byte5000/) · [本轮最佳程序](experiments/byte5000/s60000_7_1_86_1.py)
 
 九级量化卷积网络合并五个位置的预测，在 4,380 字节下达到 **99.61%**。九个程序与独立 PyTorch 实现的预测逐张一致，仍未达到 99.9%。
+
+## 10 KiB 挑战
+
+[训练、独立程序和运行记录](experiments/byte10k/) · [10,148 字节程序](experiments/byte10k/m60000_0_2__48_all.py) · [性能指标](experiments/byte10k/benchmark.json)
+
+验证集预选方案在测试集上达到 **99.58%**，混合精度对照达到 **99.69%**。后者在 Apple M5 Max 上使用 NumPy 预热后串行推理，平均每张 **0.942 毫秒**。两者均未达到 99.9%。

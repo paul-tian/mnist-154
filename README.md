@@ -94,3 +94,9 @@ The 497-byte program scored **98.31%**. The shortest program in this round to re
 [Training and nine standalone CNNs](experiments/byte5000/) · [Best observed program](experiments/byte5000/s60000_7_1_86_1.py)
 
 A 4,380-byte nine-level CNN scored **99.61%** on the standard MNIST test set with five translated views. All nine programs matched their independent PyTorch checks. The 99.9% target remains open.
+
+## The 10 KiB challenge
+
+[Training, standalone programs and measurements](experiments/byte10k/) · [10,148-byte classifier](experiments/byte10k/m60000_0_2__48_all.py) · [Benchmark data](experiments/byte10k/benchmark.json)
+
+The validation-selected classifier scored **99.58%** on MNIST. The mixed-precision alternative scored **99.69%** and averaged **0.942 ms per image** in a warm, serial NumPy run on an Apple M5 Max. Both fell short of 99.9%.
