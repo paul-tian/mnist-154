@@ -70,3 +70,9 @@ Tested on Apple Silicon with Python 3.13, Apple Clang 21, NumPy 2.5.5 and SciPy 
 - [Miles Cranmer](https://x.com/MilesCranmer/status/2137236204248764563) published the inference formula, byte encoding and original result. [@izumihakumei’s post](https://x.com/izumihakumei/status/2137449189445689497) prompted this experiment.
 - The search engine in `blocks.py` and `blocks.cpp` adapts [ajanraj/mnist’s MIT-licensed trainer](https://github.com/ajanraj/mnist/tree/4ff0f25e05d4c2d169a9d69134235d017bfe0a93/training). Changes include portable replacements for AVX-512 routines, a different feature set and codebook, and a new trial schedule. See [LICENSE](LICENSE) for the upstream notice.
 - MNIST is downloaded separately. This repository contains the independently fitted weights and evaluation records.
+
+## What if we keep only independent features?
+
+[46-feature ablation, training code and raw logs](experiments/basis46/) · [Selected 161-byte program](experiments/basis46/run/independent.py)
+
+The 57-column training matrix has numerical rank 46. Folding the original weights into a floating-point basis preserved every test prediction. Relearning 46 printable characters instead reached **93.46%** with greedy column selection and **92.91%** with pivoted QR. The strict variant disallowed zero columns and scored **92.62%**. These results use the training-loss winner for each method. Encoding the greedy selection costs 18 extra source bytes, outweighing the 11 bytes saved on weights.

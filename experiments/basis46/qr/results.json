@@ -1,0 +1,51 @@
+{
+  "outside_codebook": 18,
+  "dropped": [
+    2,
+    4,
+    5,
+    9,
+    15,
+    21,
+    27,
+    33,
+    39,
+    47,
+    52
+  ],
+  "trials": [
+    {
+      "trial": 0,
+      "selected": false,
+      "train_correct": 55416,
+      "test_correct": 9240,
+      "zero_columns": 0
+    },
+    {
+      "trial": 1,
+      "selected": false,
+      "train_correct": 55365,
+      "test_correct": 9292,
+      "zero_columns": 1
+    },
+    {
+      "trial": 2,
+      "selected": true,
+      "train_correct": 55456,
+      "test_correct": 9291,
+      "zero_columns": 1
+    },
+    {
+      "trial": 3,
+      "selected": false,
+      "train_correct": 55418,
+      "test_correct": 9300,
+      "zero_columns": 0
+    }
+  ],
+  "bytes46": 169,
+  "bytes_padded": 154,
+  "lost": 337,
+  "gained": 186,
+  "merged_hits": 9442
+}
