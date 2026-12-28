@@ -1,0 +1,19 @@
+{
+  "compiler": "Apple clang version 21.0.0 (clang-2100.5.3.3)",
+  "executable_bytes": 50632,
+  "static_work_bytes": 87144,
+  "full_peak_bytes": 1720320,
+  "rss_bytes": [
+    1720320,
+    1720320,
+    1720320
+  ],
+  "correct": 9969,
+  "extra": 109,
+  "seconds_in_predict": 5.349077,
+  "mean_ms": 0.5349077,
+  "median_ms": 0.473,
+  "p95_ms": 0.517,
+  "regular_ms": 0.4706293600242645,
+  "extra_ms": 6.3677247706422015
+}

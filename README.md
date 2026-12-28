@@ -1,6 +1,48 @@
-# MNIST in 154 bytes
+# MNIST from 154 to 10,148 bytes
 
 [中文说明](README.zh-CN.md) · [Original post](https://x.com/MilesCranmer/status/2137236204248764563) · [Author’s rules](https://x.com/MilesCranmer/status/2137489204334506114) · [Discussion in Chinese](https://x.com/izumihakumei/status/2137449189445689497)
+
+[Final NumPy program](experiments/byte10k/m60000_0_2__48_all.py) · [Streaming C port](native/)
+
+Starting with 57 independently trained characters, we reduced errors from **558 to 31** on 10,000 MNIST test images. The 10,148-byte model scored **99.69%**, leaving 92 bytes under the 10 KiB cap and 21 more errors than the 99.9% target allows. The smallest model we found above 99% used 1,361 bytes.
+
+## Milestones on one machine
+
+Rows are sorted by source size. Click a byte count for the executable Python source. Each program takes a raw 28×28 uint8 image X and produces the digit p. We count imports, preprocessing, parameters, decoding and inference. Python, NumPy, input data and training code are excluded.
+
+|Source B|Method|Accuracy|Errors|Peak RSS MiB|Mean ms/image|10k seconds|
+|---:|---|---:|---:|---:|---:|---:|
+|[154](model154.py)|57 learned bytes|94.42%|558|41.61|0.135|1.35|
+|[161](experiments/basis46/run/independent.py)|46-column basis|93.46%|654|41.70|0.140|1.40|
+|[196](experiments/byte200/model_under200.py)|FFT, under 200 B|95.57%|443|41.72|0.136|1.36|
+|[200](experiments/byte200/model_all.py)|FFT, 99 characters|95.98%|402|41.59|0.138|1.38|
+|[468](experiments/byte500/final_shape0.py)|Directional gradients|98.30%|170|41.67|0.113|1.13|
+|[497](experiments/byte500/avg_final_shape0.py)|Three deskews|98.31%|169|41.77|0.284|2.84|
+|[1,361](experiments/byte500/net2_30_0.py)|Binary MLP|99.03%|97|41.53|0.166|1.66|
+|[2,788](experiments/byte200/low96_40_4.py)|Nine-level MLP|99.03%|97|41.88|0.277|2.77|
+|[2,905](experiments/byte500/net2_48_1.py)|Ternary MLP|99.18%|82|41.59|0.187|1.87|
+|[4,380](experiments/byte5000/s60000_7_1_86_1.py)|CNN, five views|99.61%|39|41.97|1.898|18.98|
+|[9,814](experiments/byte10k/m60000_0_2__one.py)|Mixed CNN, one pass|99.66%|34|42.91|0.792|7.93|
+|[9,990](experiments/byte10k/m60000_1_2__51_5.py)|Nine-level CNN, adaptive|99.58%|42|42.64|0.757|7.58|
+|[10,148](experiments/byte10k/m60000_0_2__48_all.py)|Mixed CNN, adaptive|99.69%|31|43.38|0.931|9.31|
+
+Apple M5 Max, macOS 27.3.1, Python 3.13.13, NumPy 2.5.5. We ran each program serially on 10,000 images after 100 warm-ups, decoding weights on every image. Timing excludes startup, loading data and outer compilation. RAM is the median peak RSS of three fresh processes, each alternating two images for 30 predictions, including Python and NumPy. All hit counts matched the original runs. [Protocol](benchmarks/) · [Raw data](benchmarks/results.jsonl)
+
+The [earlier standalone profile](experiments/byte10k/benchmark.json) measured 0.942 ms/image and 45.42–45.89 MiB on the same final program. The table uses the new common harness for every model. The native implementation reduced peak RSS by about 96% relative to the 43.38 MiB rerun.
+
+## What changed between rounds
+
+1. **154 → 161 B**. The 57 features had rank 46. Floating-point folding preserved predictions. Relearning 46 printable characters reduced accuracy, and the extra 18 bytes for column selection outweighed the 11 saved characters. [Basis experiment](experiments/basis46/)
+2. **200 → 497 B**. We varied the gradient and inverse FFT sampling, then switched to deskewing, directional gradients and Gaussian pooling. The 468-byte model used 180 features. Two extra deskews bought one more correct prediction and more than doubled mean latency. [200 B](experiments/byte200/) · [500 B](experiments/byte500/)
+3. **Crossing 99%**. A 2,788-byte quantized network reached 99.03%. Later, 200 features and 30 hidden units let us pack 6,300 binary weights into 970 characters. The [1,361-byte program](experiments/byte500/net2_30_0.py) matched that score.
+4. **4,380 B**. A CNN shared kernels across locations and stored two nine-level weights per character for 6,984 weights. Five views of every image yielded 99.61% and the highest latency in this table. [5,000 B experiments](experiments/byte5000/)
+5. **10,148 B**. We distilled two teachers into a CNN with nine levels in the first two and last layers and four in the middle. Extra views on 109 low-margin images fixed seven errors and introduced four. The validation pick scored 99.58% on the test set, behind the mixed-precision alternative. Repeated use of this test set makes these comparisons exploratory. [10 KiB experiments](experiments/byte10k/) · [Per-image log](experiments/byte10k/timings.csv)
+
+## Native memory and latency
+
+The [C11 port](native/) matched all 10,000 predictions and all decisions to compute extra views. It uses int8 weights, float32 computation and two reusable activation buffers. Static mutable arrays total **85.1 KiB**. Peak process RSS was **1.64 MiB** and mean latency was **0.535 ms/image**. C decodes once at startup while Python decodes per image, so the difference reflects both implementation and runtime. The compiled executable was 50,632 bytes, measured separately from source size. [Raw results](native/results.json)
+
+## Reproducing the original 154-byte experiment
 
 Can you learn a new 57-character string for Miles Cranmer’s classifier without starting from his weights? **Yes.** The selected model gets **9,442 of 10,000** MNIST test images right (94.42%). Cranmer’s published string gets 9,511 (95.11%).
 
@@ -76,27 +118,3 @@ Tested on Apple Silicon with Python 3.13, Apple Clang 21, NumPy 2.5.5 and SciPy 
 [46-feature ablation, training code and raw logs](experiments/basis46/) · [Selected 161-byte program](experiments/basis46/run/independent.py)
 
 The 57-column training matrix has numerical rank 46. Folding the original weights into a floating-point basis preserved every test prediction. Relearning 46 printable characters instead reached **93.46%** with greedy column selection and **92.91%** with pivoted QR. The strict variant disallowed zero columns and scored **92.62%**. These results use the training-loss winner for each method. Encoding the greedy selection costs 18 extra source bytes, outweighing the 11 bytes saved on weights.
-
-## The 200-byte challenge
-
-[Training, exact programs and verification](experiments/byte200/) · [Full test log](experiments/byte200/verified.txt)
-
-Under a 200-byte cap, our best tested NumPy program scored **95.98%**. A separate nonlinear comparison reached **99.03% at 2,788 bytes**, including the decoder and all weights. None of the ten programs met both targets. Each runs on one raw MNIST digit. The comparison counts uncompressed printable ASCII, including imports. Run `python verify_models.py` from that experiment directory to score every program.
-
-## The 500-byte challenge
-
-[Training and 28 standalone programs](experiments/byte500/) · [Full test log](experiments/byte500/verified.txt)
-
-The 497-byte program scored **98.31%**. The shortest program in this round to reach 99% used **1,361 bytes** and scored **99.03%**. These exploratory comparisons reuse the standard MNIST test set.
-
-## The 5,000-byte challenge
-
-[Training and nine standalone CNNs](experiments/byte5000/) · [Best observed program](experiments/byte5000/s60000_7_1_86_1.py)
-
-A 4,380-byte nine-level CNN scored **99.61%** on the standard MNIST test set with five translated views. All nine programs matched their independent PyTorch checks. The 99.9% target remains open.
-
-## The 10 KiB challenge
-
-[Training, standalone programs and measurements](experiments/byte10k/) · [10,148-byte classifier](experiments/byte10k/m60000_0_2__48_all.py) · [Benchmark data](experiments/byte10k/benchmark.json)
-
-The validation-selected classifier scored **99.58%** on MNIST. The mixed-precision alternative scored **99.69%** and averaged **0.942 ms per image** in a warm, serial NumPy run on an Apple M5 Max. Both fell short of 99.9%.
