@@ -1,0 +1,32 @@
+[
+  {
+    "key_file": "trial0.bin",
+    "selected": false,
+    "train_correct": 56468,
+    "test_correct": 9424
+  },
+  {
+    "key_file": "trial1.bin",
+    "selected": false,
+    "train_correct": 56424,
+    "test_correct": 9438
+  },
+  {
+    "key_file": "trial2.bin",
+    "selected": false,
+    "train_correct": 56507,
+    "test_correct": 9456
+  },
+  {
+    "key_file": "trial3.bin",
+    "selected": true,
+    "train_correct": 56569,
+    "test_correct": 9442
+  },
+  {
+    "key_file": "key.bin",
+    "selected": true,
+    "train_correct": 56569,
+    "test_correct": 9442
+  }
+]

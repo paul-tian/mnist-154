@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.so
+*.pyc
+.DS_Store
+*.npz
+/runs/
+/*.npy
+/*.bin
+/*.log
+/results.json
+/one-byte.csv
