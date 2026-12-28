@@ -67,3 +67,9 @@ blocks.py / blocks.cpp 改编自 [ajanraj/mnist 的 MIT 训练器](https://githu
 [实验代码与完整模型](experiments/byte200/) · [逐图验证记录](experiments/byte200/verified.txt)
 
 200 字节以内的最佳实测准确率为 **95.98%**。非线性对照中达到 99% 的最短完整程序为 **2,788 字节，99.03%**。十个程序均未同时满足两项条件。使用原图输入，按未压缩可打印 ASCII 文件的全部字节计算，含导入、特征提取、解码和权重。
+
+## 500 字节挑战
+
+[训练脚本和 28 个独立程序](experiments/byte500/) · [逐图验证记录](experiments/byte500/verified.txt)
+
+预算内最好的程序为 **497 字节，98.31%**。本轮达到 99% 的最短程序为 **1,361 字节，99.03%**。多轮探索使用同一份 MNIST 测试集。

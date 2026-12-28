@@ -82,3 +82,9 @@ The 57-column training matrix has numerical rank 46. Folding the original weight
 [Training, exact programs and verification](experiments/byte200/) · [Full test log](experiments/byte200/verified.txt)
 
 Under a 200-byte cap, our best tested NumPy program scored **95.98%**. A separate nonlinear comparison reached **99.03% at 2,788 bytes**, including the decoder and all weights. None of the ten programs met both targets. Each runs on one raw MNIST digit. The comparison counts uncompressed printable ASCII, including imports. Run `python verify_models.py` from that experiment directory to score every program.
+
+## The 500-byte challenge
+
+[Training and 28 standalone programs](experiments/byte500/) · [Full test log](experiments/byte500/verified.txt)
+
+The 497-byte program scored **98.31%**. The shortest program in this round to reach 99% used **1,361 bytes** and scored **99.03%**. These exploratory comparisons reuse the standard MNIST test set.

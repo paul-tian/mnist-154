@@ -1,0 +1,142 @@
+{
+  "net0_32_1.py": [
+    1644,
+    9877,
+    "31930da356e3f5ab4e33d523161c23e2d9e7cb6b240c776553d52af63b0655bb"
+  ],
+  "net0_36_0.py": [
+    1279,
+    9891,
+    "5baa47c5ef72bf03e82cb43911eafd0dbccecfc720c6d24181e7c7d55102b29f"
+  ],
+  "net0_42_0.py": [
+    1425,
+    9876,
+    "e14c90f68bb0c3c62486c2013309bf493f0b501720b4091239e4d4b2588077b4"
+  ],
+  "net0_48_0.py": [
+    1573,
+    9898,
+    "98607ed690a4203450b71b0f5bb8c63bd5d4fb7f4faeee4a119f8db9b65c07a7"
+  ],
+  "net0_48_1.py": [
+    2291,
+    9897,
+    "58246ba89246247274f6887b963a67e2aee311db414b7cfc0803b2d04758bbac"
+  ],
+  "net0_60_0.py": [
+    1869,
+    9910,
+    "15635c0162ad4804ca2ffa9fac098908ec8768e3679bada4df5310d19a645d01"
+  ],
+  "net1_48_1.py": [
+    1645,
+    9896,
+    "cdcfd42216ef45c5806403045e286642685f7c51d03cb9a6ebed15257fe76f47"
+  ],
+  "net2_30_0.py": [
+    1361,
+    9903,
+    "1e3c3ba738aaa7336b9f8f97b4f0bfe1264378553a705a4db45f23a184fec97a"
+  ],
+  "net2_36_0.py": [
+    1555,
+    9729,
+    "83576e02da341d0567657dd612acf5b63423e4256748a3b4f7fc4148059750fe"
+  ],
+  "net2_48_0.py": [
+    1944,
+    9904,
+    "f9db1d32e2863144e2501816d7edd47cd106ea8ddfa521e3bb7db5b1e6e88196"
+  ],
+  "net2_48_1.py": [
+    2905,
+    9918,
+    "61aa38b4db3bf68c390acf01fde31a3404a0aef53035d38cb0e55eccdb6e1619"
+  ],
+  "net3_36_0.py": [
+    1160,
+    9863,
+    "84d3f3fe8cf46656f4dfbfea7065055a655d5a2eb47bba53b18a6ebab0cb7562"
+  ],
+  "net3_42_0.py": [
+    1286,
+    9885,
+    "11b4b0bdc687914ede779dcb15b4289a026d1313139d73360b1b1af03494750c"
+  ],
+  "net3_54_0.py": [
+    1542,
+    9898,
+    "49a243e8924a7a177389bb4b2cad6687395eff257044686811e5110ee9a0b3dc"
+  ],
+  "net2_24_0.py": [
+    1167,
+    9895,
+    "eecb9cc13d7f238240b86b4345ae6482d761f5022feecadb44578dca8e54c8d2"
+  ],
+  "final_shape3.py": [
+    500,
+    9830,
+    "130eec03bc243ff560db93703d30d7149280e429bde962c72618bd5d4ae82140"
+  ],
+  "final_golf0.py": [
+    490,
+    9825,
+    "92d61b5c496bf684a5e9bc874f5178f3b3f322c61250b148096d57be8e3ba140"
+  ],
+  "final_shape0.py": [
+    468,
+    9830,
+    "bbca19ec22b7e680855b4c0520766a5a3b97e6828785df845245cf593b802744"
+  ],
+  "final_shape2.py": [
+    440,
+    9778,
+    "43a0f10ba6fa953e215c3523cd2404c984ad52714ed61067b2273ef876ca71c8"
+  ],
+  "avg_final_shape0.py": [
+    497,
+    9831,
+    "f384c14e24b274b7870805f1759ef206ebef235f947b1bcc155a005ae5439ac8"
+  ],
+  "avg_final_shape2.py": [
+    469,
+    9776,
+    "e4f2dc1476880092f0517ba3f1275611818e9fdea19fead8eab876610a288ac7"
+  ],
+  "avg_net0_48_0.py": [
+    1608,
+    9906,
+    "6b5dc2de85fce522d4a2e1cf7bf03a0a8de06fb860c881ecb718c5fa40f60136"
+  ],
+  "avg_net3_42_0.py": [
+    1321,
+    9890,
+    "55d193810514338eb566fe61ebbe051bfb9dbc1f0ee937757887269ae501c943"
+  ],
+  "avg_net3_54_0.py": [
+    1577,
+    9895,
+    "0a0cf28d4304ac430f00cc373c94846943480c21461e8ea95bb5a75493d5a58e"
+  ],
+  "avg_net1_48_1.py": [
+    1680,
+    9894,
+    "27752cb6aca57ea9c671510c6c0bedbc3fbfc7987232bd1b2082b72ff3de5da3"
+  ],
+  "avg_net0_42_0.py": [
+    1460,
+    9874,
+    "532db2d58ae886080157d51a480c38b62d15814d80d5c844e12ebef02fb3fec5"
+  ],
+  "avg_net2_24_0.py": [
+    1202,
+    9898,
+    "ee27a59652f8aa7cb5d2cd1f67c51c40c859bf58505240856070c01334fb8099"
+  ],
+  "avg_net2_30_0.py": [
+    1396,
+    9909,
+    "81ec508bb6ec9ca06cfbd3cbee6a1c45fedc270498b9fab2576610bdfc23e26c"
+  ]
+}
