@@ -1,0 +1,87 @@
+{
+  "all": {
+    "spec": [
+      "g",
+      ".7",
+      "fft",
+      4,
+      4,
+      99
+    ],
+    "key": "'kJt&&hE}qy-raMO_JV6!mV3B?5)`x#x&$fAp{7MO7|a&,h(?fIF0uF-7h-dslj#;oVQ-i?+j'PL#- RG[;Ylb1bQ12`P%*[zEi",
+    "length": 200,
+    "rank": 81,
+    "train": 47878,
+    "validation": 9606,
+    "float_val": 9767,
+    "zeros": 0
+  },
+  "under200": {
+    "spec": [
+      "g",
+      "1",
+      "fft",
+      4,
+      4,
+      99
+    ],
+    "key": "O)m5]&hI*qy-ra7C_ZRDYl93PFJW,xSH?dfPp9'fR7@4v*Jilf2;th%S3fK!9)]R;.aQ_0c!j}Ff</rRG-$4Pz(br1229$'Cz L",
+    "length": 196,
+    "rank": 81,
+    "train": 47766,
+    "validation": 9605,
+    "float_val": 9763,
+    "zeros": 1
+  },
+  "rank46": {
+    "spec": [
+      "g",
+      ".8",
+      "fft",
+      3,
+      3,
+      57
+    ],
+    "key": " tftNdhN*YdWra<F[Z$.<Wj<mG]3f[H]oY]sEfwFyy@mzG-R.)%q;ej9P",
+    "length": 158,
+    "rank": 46,
+    "train": 47032,
+    "validation": 9478,
+    "float_val": 9728,
+    "zeros": 1
+  },
+  "chars46": {
+    "spec": [
+      "sk",
+      "1",
+      "fft",
+      3,
+      3,
+      46
+    ],
+    "key": "@ t#F~hK-cU-+a./_JT1tIex!zd3fnsgy|Rs%fw&yzP}Q8",
+    "length": 198,
+    "rank": 37,
+    "train": 46584,
+    "validation": 9386,
+    "float_val": 9735,
+    "zeros": 1
+  },
+  "full46": {
+    "spec": [
+      "z",
+      ".7",
+      ".11",
+      5,
+      5,
+      46
+    ],
+    "key": "&fJMbS7=g*H-Szdi;KfFRiLfRs8O%i0GPT7J(<}9TR<RwC",
+    "length": 195,
+    "rank": 46,
+    "train": 45839,
+    "validation": 9276,
+    "float_val": 9780,
+    "zeros": 0
+  }
+}

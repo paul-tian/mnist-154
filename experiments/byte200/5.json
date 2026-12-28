@@ -1,0 +1,17 @@
+{
+  "spec": [
+    "q",
+    ".7",
+    "fft",
+    5,
+    5,
+    90
+  ],
+  "key": "`&?'h#u_qhz3wa&;z%7_TrKz!BaveE Wf,RRa8o&]+Pwv HIl7||{XB>S|['E11h,f@V1PzUPW&R+|W~DSzK}KA@Tz",
+  "length": 200,
+  "rank": 89,
+  "train": 46848,
+  "validation": 9423,
+  "float_val": 9752,
+  "zeros": 2
+}

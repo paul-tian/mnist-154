@@ -1,0 +1,17 @@
+{
+  "spec": [
+    "h",
+    "1",
+    ".11",
+    5,
+    5,
+    71
+  ],
+  "key": "E5Y}3_Kz/cgGV-H_ZycSiI&9zE1Y~s|eR7Q#wi%;91wP-Jr4iD@RHSP07[ua~3&uE<*;G0$",
+  "length": 200,
+  "rank": 71,
+  "train": 46644,
+  "validation": 9393,
+  "float_val": 9798,
+  "zeros": 1
+}

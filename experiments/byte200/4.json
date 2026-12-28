@@ -1,0 +1,17 @@
+{
+  "spec": [
+    "z",
+    ".7",
+    ".11",
+    5,
+    5,
+    46
+  ],
+  "key": "&fJMbS7=g*H-Szdi;KfFRiLfRs8O%i0GPT7J(<}9TR<RwC",
+  "length": 195,
+  "rank": 46,
+  "train": 45839,
+  "validation": 9276,
+  "float_val": 9780,
+  "zeros": 0
+}

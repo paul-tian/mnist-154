@@ -1,0 +1,1 @@
+from numpy import*;i=c_[-14:14];X=X[i+14,(i.T+14+i*(i.T@X@i)//999999)%28];d=gradient;p=argmin([*b"@>h#cch!*4MTrM@/_Z=1z!XnJz{$9KpRoq'sEBw;0uT}fG"]**c_[11:21]@fft.irfftn(X*d(d(X))).T[:,:3].flat[:46])

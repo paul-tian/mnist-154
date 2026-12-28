@@ -1,0 +1,54 @@
+[
+  {
+    "d": 46,
+    "m": 1024,
+    "power": 8,
+    "nbits": 4,
+    "validation": 8595,
+    "bytes": 33792
+  },
+  {
+    "d": 64,
+    "m": 1024,
+    "power": 8,
+    "nbits": 4,
+    "validation": 9872,
+    "bytes": 43008
+  },
+  {
+    "d": 96,
+    "m": 1024,
+    "power": 8,
+    "nbits": 4,
+    "validation": 9876,
+    "bytes": 59392
+  },
+  {
+    "d": 128,
+    "m": 1024,
+    "power": 8,
+    "nbits": 4,
+    "validation": 9901,
+    "bytes": 75776,
+    "test": 9892,
+    "file": "packed0.bin"
+  },
+  {
+    "d": 128,
+    "m": 1024,
+    "power": 6,
+    "nbits": 8,
+    "validation": 9885,
+    "bytes": 141312
+  },
+  {
+    "d": 160,
+    "m": 2048,
+    "power": 6,
+    "nbits": 8,
+    "validation": 9929,
+    "bytes": 348160,
+    "test": 9915,
+    "file": "packed1.bin"
+  }
+]

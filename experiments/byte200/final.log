@@ -1,0 +1,10 @@
+all ['g', '.7', 'fft', 4, 4, 99]
+under200 ['g', '1', 'fft', 4, 4, 99]
+rank46 ['g', '.8', 'fft', 3, 3, 57]
+chars46 ['sk', '1', 'fft', 3, 3, 46]
+full46 ['z', '.7', '.11', 5, 5, 46]
+model_all {'spec': ['g', '.7', 'fft', 4, 4, 99], 'rank': 81, 'zeros': 2, 'train': 57436, 'bytes': 200, 'key': "P$(Z:!hI}YjWrayO_Zy)Q1y/ r5-@3=xr$tms'7a sqLODUtjfIFJuE=cf-dsWkR;oyrbmR+MgPq)c|1GTGf@7m}o%v`Pi>NzK3"}
+model_under200 {'spec': ['g', '1', 'fft', 4, 4, 99], 'rank': 81, 'zeros': 1, 'train': 57334, 'bytes': 196, 'key': "Ph(x'?hI>Yy-gaMC_z)2MK`|jFJO13vHr3f'pr'fS71dvbH,%fW&0hE=cf%dsleR;oa|UZ1ZM}Pi#IqRG$;4@7(Gg1!!zQkNz 3"}
+model_rank46 {'spec': ['g', '.8', 'fft', 3, 3, 57], 'rank': 46, 'zeros': 2, 'train': 56394, 'bytes': 158, 'key': ' AutsshE]YyWr|y/_Z@15IkxmGRdb[Hqoa_D|fw[0ul-3f-RQWqR;ej@P'}
+model_chars46 {'spec': ['sk', '1', 'fft', 3, 3, 46], 'rank': 37, 'zeros': 2, 'train': 56056, 'bytes': 198, 'key': "@>h#cch!*4MTrM@/_Z=1z!XnJz{$9KpRoq'sEBw;0uT}fG"}
+model_full46 {'spec': ['z', '.7', '.11', 5, 5, 46], 'rank': 46, 'zeros': 0, 'train': 54988, 'bytes': 193, 'key': "&fJMWSG=c*H-Sxdi;Kf%Ri|kRQ8-%iZGPTMJ(<'zT}j1ZC"}

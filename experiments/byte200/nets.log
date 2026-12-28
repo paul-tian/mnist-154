@@ -1,0 +1,5 @@
+{'program': 'low128_80_1.py', 'd': 128, 'h': 80, 'levels': 3, 'chars': 2780, 'bytes': 3429, 'test': 9909}
+{'program': 'low160_96_1.py', 'd': 160, 'h': 96, 'levels': 3, 'chars': 4104, 'bytes': 4753, 'test': 9914}
+{'program': 'low80_64_1.py', 'd': 80, 'h': 64, 'levels': 3, 'chars': 1456, 'bytes': 2104, 'test': 9891}
+{'program': 'low96_40_4.py', 'd': 96, 'h': 40, 'levels': 9, 'chars': 2140, 'bytes': 2788, 'test': 9903}
+{'program': 'low96_64_1.py', 'd': 96, 'h': 64, 'levels': 3, 'chars': 1712, 'bytes': 2360, 'test': 9897}

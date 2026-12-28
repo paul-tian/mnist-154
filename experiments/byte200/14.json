@@ -1,0 +1,17 @@
+{
+  "spec": [
+    "sk",
+    "1",
+    "fft",
+    3,
+    3,
+    48
+  ],
+  "key": "+swJ!rhd-YuWra@H_IZ1ZWex#x%M9mb_'|WH1fw&<HP}gGTm",
+  "length": 200,
+  "rank": 38,
+  "train": 46761,
+  "validation": 9411,
+  "float_val": 9746,
+  "zeros": 1
+}

@@ -76,3 +76,9 @@ Tested on Apple Silicon with Python 3.13, Apple Clang 21, NumPy 2.5.5 and SciPy 
 [46-feature ablation, training code and raw logs](experiments/basis46/) · [Selected 161-byte program](experiments/basis46/run/independent.py)
 
 The 57-column training matrix has numerical rank 46. Folding the original weights into a floating-point basis preserved every test prediction. Relearning 46 printable characters instead reached **93.46%** with greedy column selection and **92.91%** with pivoted QR. The strict variant disallowed zero columns and scored **92.62%**. These results use the training-loss winner for each method. Encoding the greedy selection costs 18 extra source bytes, outweighing the 11 bytes saved on weights.
+
+## The 200-byte challenge
+
+[Training, exact programs and verification](experiments/byte200/) · [Full test log](experiments/byte200/verified.txt)
+
+Under a 200-byte cap, our best tested NumPy program scored **95.98%**. A separate nonlinear comparison reached **99.03% at 2,788 bytes**, including the decoder and all weights. None of the ten programs met both targets. Each runs on one raw MNIST digit. The comparison counts uncompressed printable ASCII, including imports. Run `python verify_models.py` from that experiment directory to score every program.

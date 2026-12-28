@@ -1,0 +1,17 @@
+{
+  "spec": [
+    "g",
+    ".8",
+    "fft",
+    3,
+    3,
+    57
+  ],
+  "key": " tftNdhN*YdWra<F[Z$.<Wj<mG]3f[H]oY]sEfwFyy@mzG-R.)%q;ej9P",
+  "length": 158,
+  "rank": 46,
+  "train": 47032,
+  "validation": 9478,
+  "float_val": 9728,
+  "zeros": 1
+}

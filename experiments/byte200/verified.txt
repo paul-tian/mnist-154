@@ -1,0 +1,10 @@
+model_all.py 200 9598
+model_under200.py 196 9557
+model_rank46.py 158 9446
+model_chars46.py 198 9405
+model_full46.py 195 9182
+low128_80_1.py 3429 9909
+low160_96_1.py 4753 9914
+low80_64_1.py 2104 9891
+low96_40_4.py 2788 9903
+low96_64_1.py 2360 9897

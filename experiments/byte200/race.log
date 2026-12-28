@@ -1,0 +1,7 @@
+0 8.9 {'spec': ('g', '.7', 'fft', 4, 4, 99), 'key': "'kJt&&hE}qy-raMO_JV6!mV3B?5)`x#x&$fAp{7MO7|a&,h(?fIF0uF-7h-dslj#;oVQ-i?+j'PL#- RG[;Ylb1bQ12`P%*[zEi", 'length': 200, 'rank': 81, 'train': 47878, 'validation': 9606, 'float_val': 9767, 'zeros': 0}
+1 6.1 {'spec': ('q', '.7', '.11', 5, 5, 72), 'key': '&fJMS*Xrd*Hl_7ai;K,;RX|7RQ8-)qZXPTrzm<sz[a<Mt~[fO0XG-KjaS~!h5q@k0@w, X4*', 'length': 200, 'rank': 72, 'train': 46722, 'validation': 9422, 'float_val': 9787, 'zeros': 2}
+2 6.3 {'spec': ('h', '1', '.11', 5, 5, 71), 'key': 'E5Y}3_Kz/cgGV-H_ZycSiI&9zE1Y~s|eR7Q#wi%;91wP-Jr4iD@RHSP07[ua~3&uE<*;G0$', 'length': 200, 'rank': 71, 'train': 46644, 'validation': 9393, 'float_val': 9798, 'zeros': 1}
+3 5.4 {'spec': ('m', '.7', '.11', 5, 5, 57), 'key': "&fJMW,Gqd*H-_fyipS,FR{|7KQ8O%iZMPTMgm<'zTR<xZC<fd*PM$KKam", 'length': 200, 'rank': 57, 'train': 46473, 'validation': 9373, 'float_val': 9783, 'zeros': 0}
+4 4.7 {'spec': ('z', '.7', '.11', 5, 5, 46), 'key': '&fJMbS7=g*H-Szdi;KfFRiLfRs8O%i0GPT7J(<}9TR<RwC', 'length': 193, 'rank': 46, 'train': 45839, 'validation': 9276, 'float_val': 9780, 'zeros': 0}
+5 8.4 {'spec': ('q', '.7', 'fft', 5, 5, 90), 'key': "`&?'h#u_qhz3wa&;z%7_TrKz!BaveE Wf,RRa8o&]+Pwv HIl7||{XB>S|['E11h,f@V1PzUPW&R+|W~DSzK}KA@Tz", 'length': 200, 'rank': 89, 'train': 46848, 'validation': 9423, 'float_val': 9752, 'zeros': 2}
+6 5.9 {'spec': ('c', '.7', '.11', 5, 5, 70), 'key': "&fJb<__MDRg7*H-D_7y=i;-tf[R2~|fiRQfDO%i{ZXBWTYz0n)'qsAar<mhz~!kLR^@Ph)", 'length': 200, 'rank': 70, 'train': 47348, 'validation': 9524, 'float_val': 9792, 'zeros': 1}

@@ -1,0 +1,17 @@
+{
+  "spec": [
+    "g",
+    ".8",
+    "fft",
+    3,
+    3,
+    46
+  ],
+  "key": "Ela5F&hd*YMbraM/_Z[7tIE/Sxq3f]pRo|#sE(w[_f)-z8",
+  "length": 147,
+  "rank": 37,
+  "train": 45789,
+  "validation": 9266,
+  "float_val": 9668,
+  "zeros": 0
+}

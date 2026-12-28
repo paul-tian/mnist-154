@@ -1,0 +1,4 @@
+14 11.8 {'spec': ('sk', '1', 'fft', 3, 3, 48), 'key': "+swJ!rhd-YuWra@H_IZ1ZWex#x%M9mb_'|WH1fw&<HP}gGTm", 'length': 200, 'rank': 38, 'train': 46761, 'validation': 9411, 'float_val': 9746, 'zeros': 1}
+15 11.8 {'spec': ('sk', '1', 'fft', 3, 3, 46), 'key': '@ t#F~hK-cU-+a./_JT1tIex!zd3fnsgy|Rs%fw&yzP}Q8', 'length': 198, 'rank': 37, 'train': 46584, 'validation': 9386, 'float_val': 9735, 'zeros': 1}
+16 12.7 {'spec': ('g', '.8', 'fft', 3, 3, 46), 'key': 'Ela5F&hd*YMbraM/_Z[7tIE/Sxq3f]pRo|#sE(w[_f)-z8', 'length': 147, 'rank': 37, 'train': 45789, 'validation': 9266, 'float_val': 9668, 'zeros': 0}
+17 11.4 {'spec': ('g', '.8', 'fft', 3, 3, 36), 'key': ' a:ZdkhE>YjWraMl_Z}&3ILLvzqd^KpRor#D', 'length': 137, 'rank': 28, 'train': 44264, 'validation': 8971, 'float_val': 9582, 'zeros': 0}

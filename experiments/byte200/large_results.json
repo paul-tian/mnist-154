@@ -1,0 +1,23 @@
+[
+  {
+    "features": 160,
+    "landmarks": 4096,
+    "validation": 9948,
+    "test": 9933,
+    "weights_bytes": 2785280
+  },
+  {
+    "features": 46,
+    "landmarks": 4096,
+    "validation": 9901,
+    "test": 9897,
+    "weights_bytes": 917504
+  },
+  {
+    "features": 128,
+    "landmarks": 1024,
+    "validation": 9915,
+    "test": 9912,
+    "weights_bytes": 565248
+  }
+]

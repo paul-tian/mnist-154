@@ -1,0 +1,1 @@
+from numpy import*;a,b=gradient(X**.7);s=sin(c_[1:6]*r_[1:29]*.11);p=argmin([*b"&fJMWSG=c*H-Sxdi;Kf%Ri|kRQ8-%iZGPTMJ(<'zT}j1ZC"]**c_[11:21]@(s@([a*a,a*b,b*b]/(1+hypot(a,b))**.5)@s.T).T.flat[:46])
